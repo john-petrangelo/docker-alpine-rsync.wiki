@@ -1,0 +1,1 @@
+The pages here show how to configure the things, such as RoboRio, Talon SRX, radio, etc.
